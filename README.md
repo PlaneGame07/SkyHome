@@ -4,6 +4,8 @@ A landscape tablet dashboard for **Android Only**. It shows the weather for your
 
 **For recreational use and situational awareness only.** SkyHome must not be used for navigation, flight planning or any tactical decision. Nothing in it is checked against official aviation or weather sources.
 
+# Note there wont be a new version in December (I will be busy)
+
 ## Features
 
 - Current weather, hourly and 7 day forecast, with a choice of forecast models
